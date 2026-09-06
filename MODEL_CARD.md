@@ -696,8 +696,8 @@ FG, 2018.
 
 This project was developed collaboratively.
 
-**Avinash Sharma**
-**Kajal Lakra**
+**Avinash Sharma**, 
+**Kajal Lakra** and
 **Snehal Tirkey**
 
 - Face detection and system integration
