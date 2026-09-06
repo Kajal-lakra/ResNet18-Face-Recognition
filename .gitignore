@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+.vscode
+.env
+large datasets
+training logs containing private information
