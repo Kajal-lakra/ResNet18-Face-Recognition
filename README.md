@@ -432,45 +432,6 @@ The application displays:
 
 For images containing multiple faces, the system generates embeddings for the detected faces and compares the resulting embeddings.
 
----
-
-# Repository Structure
-
-ResNet18-Face-Recognition/
-│
-├── models/
-│   ├── face_recognition_v1.pth
-│   └── face_detection.pth
-│
-├── src/
-│   ├── model.py
-│   ├── face_recog_train.py
-│   ├── inference.py
-│   └── evaluate.py
-│
-├── app/
-│   └── UI_Cam.py
-│
-├── evaluation/
-│   ├── roc_curve.png
-│   ├── similarity_distribution.png
-│   ├── accuracy_vs_threshold.png
-│   ├── tsne_embeddings.png
-│   └── confusion_matrix.png
-│
-├── images/
-│   └── demo.png
-│
-├── docs/
-│   └── architecture.png
-│
-├── MODEL_CARD.md
-├── requirements.txt
-├── README.md
-├── LICENSE
-└── .gitignore
-
----
 
 # Model Files
 
@@ -645,8 +606,8 @@ Detailed information about the model, training process, evaluation, limitations,
 
 This project was developed collaboratively.
 
-**Avinash Sharma**
-**Kajal Lakra**
+**Avinash Sharma**, 
+**Kajal Lakra** and
 **Snehal Tirkey**
 
 - Face detection and system integration
