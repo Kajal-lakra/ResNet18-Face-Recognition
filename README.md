@@ -6,7 +6,7 @@ The system detects faces, converts them into 512-dimensional embeddings, and com
 
 > This repository contains the face recognition component of the IdentitySpace project. The face detector is maintained separately, but its checkpoint is included here so the complete inference pipeline can be run from this repository.
 
----
+----
 
 ## Demo
 
